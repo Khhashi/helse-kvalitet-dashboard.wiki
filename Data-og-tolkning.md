@@ -1,30 +1,32 @@
-# Data og tolkning
+# Tall og usikkerhet
 
-Dashboardet bruker aggregerte resultatdata fra Tonsilleregisteret, publisert av SKDE. Det viser gruppedata per helseforetak, indikator og år – ikke journalopplysninger om enkeltpersoner.
+Dashboardet bruker samlede tall fra Tonsilleregisteret. SKDE publiserer dataene. Tallene gjelder grupper av pasienter ved hvert helseforetak, for en bestemt indikator og et bestemt år. De viser ikke opplysninger om enkeltpersoner.
 
-## Hva tallene betyr
+## Slik leser du tallene
 
-- **Resultat/prosent** viser registerets mål for den valgte indikatoren og perioden.
-- **Antall pasienter** viser hvor mange som inngår i resultatet. Små tall gir større usikkerhet.
-- **Landssnitt** er sammenligningsgrunnlaget for helseforetakene i visningen.
-- **Utvikling over tid** bør leses sammen med antall pasienter og usikkerheten for hvert år.
+- **Resultat i prosent:** viser verdien for indikatoren du har valgt.
+- **Antall pasienter:** viser hvor mange personer tallet bygger på. Få pasienter gir større usikkerhet.
+- **Landssnitt:** viser gjennomsnittet for helseforetakene i visningen.
+- **Utvikling over tid:** se både på resultatet, antall pasienter og usikkerheten for hvert år.
 
-Indikatorene har ulik retning. For noen er lavere verdi ønskelig, for andre høyere. Dashboardet bruker metadata fra datasettet for å vise riktig retning.
+For noen indikatorer er et lavt tall ønskelig. For andre er et høyt tall ønskelig. Dashboardet bruker informasjon fra datasettet for å vise dette riktig.
 
-## Usikkerhet og sammenligninger
+## Usikkerhet og sammenligning
 
-En enkel rangering kan få små helseforetak til å se best eller dårligst ut på grunn av tilfeldige variasjoner. Derfor merker dashboardet «bedre» eller «svakere» enn snittet bare når hele 95 % Wilson-intervallet ligger på én side av snittet.
+Når få pasienter inngår, kan tilfeldige utslag få et helseforetak til å se best eller dårligst ut. Derfor merker dashboardet bare et resultat som «bedre» eller «svakere» enn snittet når 95 %-intervallet ligger helt på én side av snittet. Intervallet viser hvor usikkert resultatet kan være.
 
-Sammenligningene korrigerer ikke for at mange helseforetak vurderes samtidig. Enkelte forskjeller kan derfor fortsatt oppstå tilfeldig. Et resultat uten merking betyr ikke nødvendigvis at foretakene er like; det betyr at dataene ikke gir grunnlag for å markere en tydelig forskjell med denne metoden.
+Beregningen tar ikke hensyn til at mange helseforetak sammenlignes samtidig. Derfor kan noen tydelige forskjeller fortsatt skyldes tilfeldigheter.
 
-## Bruk med omtanke
+Hvis et resultat ikke har merket «bedre» eller «svakere», betyr det ikke at helseforetakene er like. Det betyr at tallene ikke gir nok grunnlag til å vise en tydelig forskjell med denne metoden.
 
-Dette dashboardet er et visningsverktøy for aggregerte kvalitetsdata, ikke en rangering av klinisk kvalitet eller et grunnlag for valg av behandling. Tallene skal ikke brukes til beslutninger om enkeltpasienter. Se registerets kildedokumentasjon for metode og definisjoner.
+## Bruk tallene med omtanke
 
-Prosjektet er uavhengig og ikke laget av eller for SKDE eller Helse Nord. KI-funksjonen kan hjelpe med å forklare tallene, men kan ta feil og erstatter ikke registerets dokumentasjon eller faglig vurdering.
+Dashboardet viser samlede kvalitetsdata. Det er ikke en rangering av hvor gode helseforetakene er, og tallene skal ikke brukes til å velge behandling for enkeltpasienter. Se dokumentasjonen fra registeret for detaljer om metode og definisjoner.
+
+Dette er et uavhengig prosjekt. Det er ikke laget av eller for SKDE eller Helse Nord. KI-funksjonen kan forklare tallene, men kan ta feil. Den erstatter ikke registerets dokumentasjon eller faglig vurdering.
 
 - [SKDE](https://www.skde.no/)
 - [README og datakilde](https://github.com/Khhashi/helse-kvalitet-dashboard)
-- [Arkitektur og beregninger](https://github.com/Khhashi/helse-kvalitet-dashboard/blob/main/docs/ARCHITECTURE.md)
+- [Hvordan tallene regnes ut](https://github.com/Khhashi/helse-kvalitet-dashboard/blob/main/docs/ARCHITECTURE.md)
 
 Tilbake til [[Home]].
