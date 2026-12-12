@@ -1,38 +1,40 @@
 # Helsekvalitet
 
-Velkommen til utviklerwikien for Helsekvalitet. Dashboardet viser aggregerte kvalitetsdata fra Tonsilleregisteret og lar deg sammenligne helseforetak i tabell, på kart og på egne detaljsider.
+Helsekvalitet viser samlede tall fra Tonsilleregisteret. Du kan sammenligne helseforetak i en tabell og på et kart, eller åpne en side med detaljer.
 
-> Tallene beskriver grupper og skal ikke brukes til beslutninger om enkeltpasienter. Dette er et uavhengig prosjekt, ikke laget av eller for SKDE eller Helse Nord.
+> Tallene gjelder grupper, ikke enkeltpasienter. Ikke bruk dem til å velge behandling. Dette er et uavhengig prosjekt, ikke laget av eller for SKDE eller Helse Nord.
 
-## Kom i gang
+## Start her
 
-- [[Lokal utvikling|Lokal-utvikling]] – kjør appen og sjekk endringer
-- [[Arkitektur|Arkitektur]] – forstå datakilden, beregningene og appens oppbygning
-- [[Data og tolkning|Data-og-tolkning]] – hva tallene betyr og hvordan usikkerhet vises
-- [[Bidrag|Bidrag]] – tester, pull requests og sikkerhetsfeil
+- [[Lokal utvikling|Lokal-utvikling]] – start appen og kjør testene.
+- [[Arkitektur|Arkitektur]] – se hvordan appen bruker data og lager diagrammer.
+- [[Data og tolkning|Data-og-tolkning]] – lær hva tallene viser og hvor usikre de kan være.
+- [[Bidrag|Bidrag]] – se hvordan du kan hjelpe til.
 
-## Hva dashboardet viser
+## Dette viser dashboardet
 
-- Resultater for blødning, smerter og symptomfrihet
-- Sammenligning av helseforetak, år og landssnitt
-- Interaktivt kart, søk og delbare lenker til valgte visninger
-- Detaljsider med utvikling over tid, antall pasienter og usikkerhet
-- KI-spørsmål om tallene, med faste datasvar som reserve når KI-tjenesten ikke svarer
+- Tall for blødning, smerter og symptomfrihet.
+- Sammenligning av helseforetak, år og landssnitt.
+- Kart, søk og lenker som lagrer valgene dine.
+- Detaljsider med tall for hvert år, antall pasienter og usikkerhet.
+- KI-svar på spørsmål om tallene. Noen spørsmål får faste svar hvis KI-tjenesten ikke virker.
 
-| Område | Teknologi |
+## Teknologi
+
+| Del | Teknologi |
 |---|---|
 | App | Next.js 16, React 19, TypeScript |
-| Stil | Tailwind CSS |
+| Utseende | Tailwind CSS |
 | Data | JSON-filer fra Tonsilleregisteret |
 | Tester | Vitest, Playwright og axe |
-| Hosting | Vercel |
+| Drift | Vercel |
 
-## Kilder og dokumentasjon
+## Lenker
 
-- [Live demo](https://helse-kvalitet-dashboard.vercel.app)
+- [Prøv live demoen](https://helse-kvalitet-dashboard.vercel.app)
 - [README og oppstart](https://github.com/Khhashi/helse-kvalitet-dashboard#kjør-lokalt)
 - [Arkitekturdokument](https://github.com/Khhashi/helse-kvalitet-dashboard/blob/main/docs/ARCHITECTURE.md)
 - [Bidragsguide](https://github.com/Khhashi/helse-kvalitet-dashboard/blob/main/CONTRIBUTING.md)
 - [Sikkerhetspolicy](https://github.com/Khhashi/helse-kvalitet-dashboard/blob/main/SECURITY.md)
 
-Tonsilleregisterets data er publisert av [SKDE](https://www.skde.no/). Tallene kan være usikre når få pasienter inngår; se [[Data og tolkning|Data-og-tolkning]].
+Dataene er publisert av [SKDE](https://www.skde.no/). Tall basert på få pasienter er mer usikre. Les [[Data og tolkning|Data-og-tolkning]] før du sammenligner.
