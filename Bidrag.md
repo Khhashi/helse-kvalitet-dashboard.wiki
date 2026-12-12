@@ -1,35 +1,37 @@
-# Bidrag
+# Bidra til Helsekvalitet
 
-Takk for at du vil bidra til Helsekvalitet.
+Takk for at du vil bidra.
 
-## Arbeidsflyt
+## Slik gjør du en endring
 
-1. Opprett eller finn en issue som beskriver hva som skal løses.
-2. Lag en egen branch fra main.
-3. Gjør endringen og legg til tester for ny funksjonalitet.
-4. Kjør kontrollene lokalt:
+1. Finn en issue om oppgaven, eller lag en ny.
+2. Lag en egen gren fra `main`.
+3. Gjør endringen. Legg til tester for ny funksjon.
+4. Kjør kontrollene:
 
-       npm run lint
-       npx tsc --noEmit
-       npm test
-       npm run build && npm run e2e
+   ```bash
+   npm run lint
+   npx tsc --noEmit
+   npm test
+   npm run build && npm run e2e
+   ```
 
-5. Åpne en pull request som viser til issuen. Hold endringen liten og forklar hva som er endret og hvorfor.
+5. Åpne en pull request som viser til issuen. Skriv hva du endret og hvorfor. Hold endringen liten.
 
-GitHub Actions kjører sjekkene på pull requests. Vercel lager en forhåndsvisning. Vent til sjekkene er grønne og se over forhåndsvisningen før merge.
+GitHub Actions kjører kontrollene. Vercel lager en testversjon av appen. Vent til alle kontrollene er grønne, og se gjennom testversjonen før du ber om å få endringen slått sammen.
 
-## Retningslinjer
+## Dette ber vi om
 
-- Skriv på norsk og bruk klarspråk i brukergrensesnittet.
-- Legg beregninger i src/lib så de kan testes uten nettleser.
-- Ta hensyn til datakilde, indikatorretning, pasientantall og statistisk usikkerhet.
-- Ikke presenter dashboardet som medisinsk rådgivning eller som en rangering av klinisk kvalitet.
-- Ikke legg hemmeligheter, personopplysninger eller rådata som ikke er publisert av kilden i repoet.
+- Skriv på norsk og bruk enkle ord i appen.
+- Legg beregninger i `src/lib`. Da kan de testes uten nettleser.
+- Ta hensyn til datakilden, hva indikatoren måler, hvor mange pasienter som inngår og usikkerheten i tallene.
+- Ikke framstill dashboardet som medisinske råd eller en rangering av kvaliteten på behandling.
+- Ikke legg inn hemmeligheter, personopplysninger eller data som ikke er publisert av kilden.
 
-Se [bidragsguiden](https://github.com/Khhashi/helse-kvalitet-dashboard/blob/main/CONTRIBUTING.md) og [[Data og tolkning|Data-og-tolkning]].
+Les [bidragsguiden](https://github.com/Khhashi/helse-kvalitet-dashboard/blob/main/CONTRIBUTING.md) og [[Data og tolkning|Data-og-tolkning]].
 
-## Sikkerhetsfeil
+## Meld fra om sikkerhetsfeil
 
-Ikke publiser detaljer om en sårbarhet i en offentlig issue eller pull request. Følg [sikkerhetspolicyen](https://github.com/Khhashi/helse-kvalitet-dashboard/blob/main/SECURITY.md).
+Ikke legg detaljer om en sikkerhetsfeil i en offentlig issue eller pull request. Følg [sikkerhetspolicyen](https://github.com/Khhashi/helse-kvalitet-dashboard/blob/main/SECURITY.md).
 
 Tilbake til [[Home]].
